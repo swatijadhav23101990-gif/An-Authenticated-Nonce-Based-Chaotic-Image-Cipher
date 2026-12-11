@@ -1,0 +1,116 @@
+{
+ "acm_audit_fixed_point_only": {
+  "N": 256,
+  "parameter_sets": 600,
+  "draws_per_accepted": 1.1416666666666666,
+  "fixed_point_share_max": 0.0078125,
+  "period_min": 3.0,
+  "period_p5": 12.0,
+  "period_median": 64.0,
+  "period_max": 256.0,
+  "share_period_below_pmin": 5.666666666666666,
+  "share_period_le_8": 4.333333333333334,
+  "pmin": 16
+ },
+ "acm_audit_final_criteria": {
+  "N": 256,
+  "parameter_sets": 600,
+  "draws_per_accepted": 3.7133333333333334,
+  "fixed_point_share_max": 0.0001220703125,
+  "period_min": 96.0,
+  "period_p5": 96.0,
+  "period_median": 128.0,
+  "period_max": 256.0,
+  "share_period_below_pmin": 0.0,
+  "share_period_le_8": 0.0,
+  "pmin": 16
+ },
+ "max_period_N256": 256,
+ "size_feasibility": {
+  "16": {
+   "success_of_100": 100,
+   "mean_attempts": 16.64
+  },
+  "24": {
+   "success_of_100": 97,
+   "mean_attempts": 44.96907216494845
+  },
+  "32": {
+   "success_of_100": 100,
+   "mean_attempts": 4.7
+  },
+  "48": {
+   "success_of_100": 100,
+   "mean_attempts": 6.54
+  },
+  "64": {
+   "success_of_100": 100,
+   "mean_attempts": 1.945
+  },
+  "128": {
+   "success_of_100": 100,
+   "mean_attempts": 2.76
+  },
+  "256": {
+   "success_of_100": 100,
+   "mean_attempts": 2.57
+  },
+  "512": {
+   "success_of_100": 100,
+   "mean_attempts": 1.0
+  }
+ },
+ "sbox_modulo_bias_32bit": {
+  "max_relative_deviation": 5.9138983488082886e-08,
+  "log2": -24.011315313227833
+ },
+ "sbox_modulo_bias_16bit_first_version": {
+  "max_relative_deviation": 0.003875732421875
+ },
+ "header_parsing": {
+  "first_version_pre_auth_ms": {
+   "R=2": 1.685598000221944,
+   "R=50": 56.019270999968285,
+   "R=255": 278.3312910000859
+  },
+  "final_error_types": {
+   "ValueError": 1000
+  },
+  "final_ms_mean": 0.018389375008155184,
+  "final_ms_max": 0.16574700021010358,
+  "supported_N": [
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096
+  ],
+  "max_R": 4
+ },
+ "integrity_exhaustive": {
+  "by_region": {
+   "header (all 160 bits)": [
+    160,
+    160
+   ],
+   "tag (all 256 bits)": [
+    256,
+    256
+   ],
+   "ciphertext (1000 random bits)": [
+    1000,
+    1000
+   ]
+  },
+  "extension_rejected": 2,
+  "all_rejected": true
+ },
+ "cpa_baseline": {
+  "target_zero_pct": 10.504150390625,
+  "uniform_guess_pct": 0.390625,
+  "expected_no_information_pct": 4.111183068976318
+ }
+}

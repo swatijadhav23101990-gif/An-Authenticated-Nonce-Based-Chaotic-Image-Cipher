@@ -1,0 +1,343 @@
+{
+ "affinity_pct": {
+  "Parida 2025": 100.0,
+  "Soleymani 2014": 100.0,
+  "S0 (Guan-style)": 100.0,
+  "AES-128-CBC": 0.0,
+  "AES-128-GCM (fixed nonce)": 100.0,
+  "HCC-2 (fixed nonce)": 0.0
+ },
+ "cpa3": {
+  "S0 (Guan-style)": {
+   "pixels_recovered_pct": 100.0,
+   "PSNR": 99.0,
+   "queries": 3
+  },
+  "Parida 2025": {
+   "pixels_recovered_pct": 100.0,
+   "PSNR": 99.0,
+   "queries": 3
+  },
+  "HCC-2 fixed nonce (nonce reuse)": {
+   "pixels_recovered_pct": 4.18853759765625,
+   "PSNR": 6.738632657473891,
+   "queries": 3
+  },
+  "HCC-2 fresh nonce per query": {
+   "pixels_recovered_pct": 4.26025390625,
+   "PSNR": 6.754752003463551,
+   "queries": 3
+  }
+ },
+ "soleymani_full_break_N16": {
+  "queries": 2049,
+  "recovered_all": true,
+  "targets": 5
+ },
+ "header_validation": {
+  "N=65535 (unsupported size)": {
+   "result": "rejected: unsupported image size 65535 (supported: powers of two 32..4096)",
+   "ms": 0.03061600000364706
+  },
+  "R=255 rounds": {
+   "result": "rejected: unsupported round count 255",
+   "ms": 0.005838000106450636
+  },
+  "valid size, forged tag (N=4096)": {
+   "result": "rejected: authentication failed",
+   "ms": 34.068617000230006
+  },
+  "wrong length": {
+   "result": "rejected: length does not match header",
+   "ms": 0.012688999959209468
+  },
+  "empty": {
+   "result": "rejected: container too short",
+   "ms": 0.002562999725341797
+  }
+ },
+ "integrity_gcm_rejected": 1000,
+ "integrity": {
+  "trials": 1000,
+  "rejected": 1000,
+  "by_region": {
+   "header": [
+    1,
+    1
+   ],
+   "ciphertext": [
+    999,
+    999
+   ],
+   "tag": [
+    0,
+    0
+   ]
+  },
+  "truncations_rejected": "4/4",
+  "wrong_key_rejected": "20/20",
+  "unauthenticated_schemes_accept_tampering": "Parida, Soleymani, S0, AES-CBC: 100% (no integrity check)"
+ },
+ "random_keystream": {
+  "monobit": {
+   "pass_pct": 100.0,
+   "mean_p": 0.4862169033925443
+  },
+  "runs": {
+   "pass_pct": 99.0,
+   "mean_p": 0.5343355008869909
+  },
+  "block-frequency": {
+   "pass_pct": 100.0,
+   "mean_p": 0.48440245175015817
+  },
+  "byte chi-square": {
+   "pass_pct": 100.0,
+   "mean_p": 0.4893285116560232
+  },
+  "lag-1 serial correlation": {
+   "pass_pct": 100.0,
+   "mean_p": 0.5109450766785963
+  }
+ },
+ "random_cipher_zero_image": {
+  "monobit": {
+   "pass_pct": 99.0,
+   "mean_p": 0.4885816507676159
+  },
+  "runs": {
+   "pass_pct": 100.0,
+   "mean_p": 0.5106564830799675
+  },
+  "block-frequency": {
+   "pass_pct": 96.0,
+   "mean_p": 0.5219315140429338
+  },
+  "byte chi-square": {
+   "pass_pct": 99.0,
+   "mean_p": 0.5408854468956278
+  },
+  "lag-1 serial correlation": {
+   "pass_pct": 98.0,
+   "mean_p": 0.5294880142613215
+  }
+ },
+ "random_cipher_cameraman": {
+  "monobit": {
+   "pass_pct": 99.0,
+   "mean_p": 0.5178318516166883
+  },
+  "runs": {
+   "pass_pct": 100.0,
+   "mean_p": 0.4916011148987579
+  },
+  "block-frequency": {
+   "pass_pct": 98.0,
+   "mean_p": 0.4906025673638865
+  },
+  "byte chi-square": {
+   "pass_pct": 97.0,
+   "mean_p": 0.4713962715335718
+  },
+  "lag-1 serial correlation": {
+   "pass_pct": 98.0,
+   "mean_p": 0.5105894677479812
+  }
+ },
+ "reproducibility": {
+  "O0": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1,
+    -1
+   ],
+   "identical": true
+  },
+  "O2 (reference)": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1,
+    -1
+   ],
+   "identical": true
+  },
+  "O3 native": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1,
+    -1
+   ],
+   "identical": true
+  },
+  "O2 native FMA contraction": {
+   "first_divergence_byte_per_seed": [
+    0,
+    0,
+    0
+   ],
+   "identical": false
+  },
+  "O3 fast-math": {
+   "first_divergence_byte_per_seed": [
+    0,
+    0,
+    0
+   ],
+   "identical": false
+  },
+  "pure-Python float reference (4000 bytes)": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1
+   ],
+   "identical": true
+  }
+ },
+ "cpu_has_fma": true,
+ "seed_resolution_pct_bytes_changed(x0,y0,z0)": {
+  "1e-10": [
+   99.56512451171875,
+   99.6063232421875,
+   99.57733154296875
+  ],
+  "1e-12": [
+   99.59564208984375,
+   99.59259033203125,
+   99.6124267578125
+  ],
+  "1e-13": [
+   99.62921142578125,
+   99.57427978515625,
+   99.6063232421875
+  ],
+  "1e-14": [
+   99.59716796875,
+   99.60784912109375,
+   99.60784912109375
+  ],
+  "1e-15": [
+   0.0,
+   99.59564208984375,
+   0.0
+  ],
+  "1e-16": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "timing_ms": {
+  "256": {
+   "HCC-2 encrypt (fresh nonce, incl. key schedule)": [
+    43.55784596664307,
+    7.035244512648694
+   ],
+   "HCC-2 decrypt (core)": [
+    62.288112966704524,
+    1.624619258212775
+   ],
+   "HCC-2 seal (encrypt+MAC)": [
+    44.887390433344386,
+    7.9714658472336
+   ],
+   "HCC-2 open (verify+decrypt)": [
+    46.369052400071574,
+    4.374076041711979
+   ],
+   "S0 ACM+Chen XOR": [
+    7.651784966719788,
+    0.023063066116806856
+   ],
+   "Parida 2025": [
+    0.10894319995410721,
+    0.005210163695423134
+   ],
+   "Soleymani 2014 (p=3, key setup excluded)": [
+    3.1585391000135132,
+    0.27411192702190973
+   ],
+   "AES-128-CBC": [
+    0.07130383337425883,
+    0.004479361156517814
+   ],
+   "AES-128-GCM": [
+    0.025307666646767757,
+    0.004196319952313945
+   ]
+  },
+  "512": {
+   "HCC-2 encrypt (fresh nonce, incl. key schedule)": [
+    146.93620349999037,
+    9.555169700354007
+   ],
+   "HCC-2 decrypt (core)": [
+    144.7246511333257,
+    3.5352640372636293
+   ],
+   "HCC-2 seal (encrypt+MAC)": [
+    151.72249659995032,
+    16.418352849744327
+   ],
+   "HCC-2 open (verify+decrypt)": [
+    138.81178120000186,
+    3.1016783793367098
+   ],
+   "S0 ACM+Chen XOR": [
+    30.814084133347325,
+    1.9892383655099743
+   ],
+   "Parida 2025": [
+    0.4299153666427931,
+    0.016204458765810108
+   ],
+   "Soleymani 2014 (p=3, key setup excluded)": [
+    12.688615666699357,
+    0.6712055713258033
+   ],
+   "AES-128-CBC": [
+    0.267475133341577,
+    0.006348586520913156
+   ],
+   "AES-128-GCM": [
+    0.09040529998856073,
+    0.0037866939824654543
+   ]
+  }
+ },
+ "robustness": {
+  "S0": {
+   "salt_pepper_1pct_PSNR": 27.933018313855897,
+   "block_64x64_PSNR": 19.800940444939176
+  },
+  "Parida 2025": {
+   "salt_pepper_1pct_PSNR": 24.841531000902997,
+   "block_64x64_PSNR": 16.764510113849358
+  },
+  "Soleymani 2014": {
+   "salt_pepper_1pct_PSNR": 18.80298365489676,
+   "block_64x64_PSNR": 17.814725709967696
+  },
+  "HCC-2": {
+   "salt_pepper_1pct_PSNR": 18.4617963031339,
+   "block_64x64_PSNR": 14.96824509864058
+  }
+ },
+ "rgb": {
+  "lossless": true,
+  "entropy": [
+   7.997429378308873,
+   7.9972284386250365,
+   7.997480612317294
+  ],
+  "corr_H": [
+   -0.0032621319129146216,
+   0.007634896624640492,
+   0.014572740257159492
+  ],
+  "plain_entropy": [
+   7.34054977375863,
+   7.440170985922484,
+   7.416100284754984
+  ]
+ }
+}
