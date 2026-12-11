@@ -1,0 +1,178 @@
+{
+ "crosscheck": [
+  {
+   "N": 32,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 32,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 32,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 32,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 32,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 64,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 64,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 64,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 64,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 64,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 128,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 128,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 128,
+   "identical": true,
+   "roundtrip": true
+  },
+  {
+   "N": 256,
+   "identical": true,
+   "roundtrip": true
+  }
+ ],
+ "roundtrip": [
+  {
+   "N": 32,
+   "kind": "random",
+   "ok": true
+  },
+  {
+   "N": 32,
+   "kind": "zeros",
+   "ok": true
+  },
+  {
+   "N": 32,
+   "kind": "ones",
+   "ok": true
+  },
+  {
+   "N": 32,
+   "kind": "ramp",
+   "ok": true
+  },
+  {
+   "N": 64,
+   "kind": "random",
+   "ok": true
+  },
+  {
+   "N": 64,
+   "kind": "zeros",
+   "ok": true
+  },
+  {
+   "N": 64,
+   "kind": "ones",
+   "ok": true
+  },
+  {
+   "N": 64,
+   "kind": "ramp",
+   "ok": true
+  },
+  {
+   "N": 128,
+   "kind": "random",
+   "ok": true
+  },
+  {
+   "N": 128,
+   "kind": "zeros",
+   "ok": true
+  },
+  {
+   "N": 128,
+   "kind": "ones",
+   "ok": true
+  },
+  {
+   "N": 128,
+   "kind": "ramp",
+   "ok": true
+  },
+  {
+   "N": 256,
+   "kind": "random",
+   "ok": true
+  },
+  {
+   "N": 256,
+   "kind": "zeros",
+   "ok": true
+  },
+  {
+   "N": 256,
+   "kind": "ones",
+   "ok": true
+  },
+  {
+   "N": 256,
+   "kind": "ramp",
+   "ok": true
+  },
+  {
+   "N": 512,
+   "kind": "random",
+   "ok": true
+  },
+  {
+   "N": 512,
+   "kind": "zeros",
+   "ok": true
+  },
+  {
+   "N": 512,
+   "kind": "ones",
+   "ok": true
+  },
+  {
+   "N": 512,
+   "kind": "ramp",
+   "ok": true
+  }
+ ],
+ "sboxes_bijective": true,
+ "all_identical": true
+}

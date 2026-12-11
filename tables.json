@@ -1,0 +1,1080 @@
+{
+ "table2": {
+  "Plaintext": {
+   "entropy": 6.552283343634896,
+   "chi2": 319876.9951171875,
+   "chi2_pass": 0,
+   "H": 0.9265048454543441,
+   "V": 0.8905282943580232,
+   "D": 0.8525480263366619
+  },
+  "Parida 2025 (Tinkerbell LSB + ACM)": {
+   "entropy": 6.571026583254108,
+   "chi2": 293143.83203125,
+   "chi2_pass": 0,
+   "H": 0.15296882280933177,
+   "V": 0.06399373226461794,
+   "D": 0.10449207023284654
+  },
+  "Soleymani 2014 (Henon + ACM, p=3)": {
+   "entropy": 7.997214495854778,
+   "chi2": 252.7216796875,
+   "chi2_pass": 8,
+   "H": 0.01120178451327777,
+   "V": 0.012260521837397106,
+   "D": 0.015108886034525834
+  },
+  "S0: ACM + Chen XOR (Guan-style)": {
+   "entropy": 7.997109360186538,
+   "chi2": 262.443359375,
+   "chi2_pass": 8,
+   "H": 0.012376432154497814,
+   "V": 0.0077098550213341045,
+   "D": 0.01260329630558794
+  },
+  "AES-128-CBC (fixed IV)": {
+   "entropy": 7.99718172520923,
+   "chi2": 256.1513671875,
+   "chi2_pass": 8,
+   "H": 0.015092200388502418,
+   "V": 0.009869934878366467,
+   "D": 0.012261564072874397
+  },
+  "AES-128-GCM (fixed nonce)": {
+   "entropy": 7.9970292449368365,
+   "chi2": 269.8232421875,
+   "chi2_pass": 8,
+   "H": 0.011055345968867453,
+   "V": 0.008778530636600064,
+   "D": 0.007850137194051577
+  },
+  "HCC-2 (R=2, fixed nonce)": {
+   "entropy": 7.997257693424135,
+   "chi2": 249.1826171875,
+   "chi2_pass": 8,
+   "H": 0.005343647819460012,
+   "V": 0.011143386047551114,
+   "D": 0.014729715348299373
+  },
+  "HCC-2 (fresh nonce)": {
+   "entropy": 7.997238705007106,
+   "chi2": 251.5673828125,
+   "chi2_pass": 8,
+   "H": 0.013163502541604158,
+   "V": 0.015090731437804374,
+   "D": 0.011105279841396455
+  }
+ },
+ "table2_zero_image_entropy": {
+  "Plaintext": -0.0,
+  "Parida 2025 (Tinkerbell LSB + ACM)": 0.9185042296895616,
+  "Soleymani 2014 (Henon + ACM, p=3)": 7.997189368028823,
+  "S0: ACM + Chen XOR (Guan-style)": 7.997074805451101,
+  "AES-128-CBC (fixed IV)": 7.997320993810037,
+  "AES-128-GCM (fixed nonce)": 7.997083312894311,
+  "HCC-2 (R=2, fixed nonce)": 7.997597769789217,
+  "HCC-2 (fresh nonce)": 7.9976876404965855
+ },
+ "table3_4": {
+  "Parida 2025 (Tinkerbell LSB + ACM)": {
+   "trials": 800,
+   "NPCR": 0.00152587890625,
+   "NPCR_ci": 0.0,
+   "UACI": 7.838828890931373e-06,
+   "UACI_ci": 3.0077183245933007e-07,
+   "bits": 0.00035500526428222656,
+   "bits_ci": 1.6354099954340418e-05,
+   "NPCR_pass": 0.0,
+   "UACI_pass": 0.0,
+   "NPCR_min": 0.00152587890625,
+   "UACI_min": 5.983838848039216e-06,
+   "UACI_max": 1.7951516544117648e-05
+  },
+  "Soleymani 2014 (Henon + ACM, p=3)": {
+   "trials": 800,
+   "NPCR": 86.43058013916016,
+   "NPCR_ci": 0.6336286815379765,
+   "UACI": 18.643349890615426,
+   "UACI_ci": 0.5282313402170723,
+   "bits": 23.085505723953247,
+   "bits_ci": 0.6728752996066376,
+   "NPCR_pass": 0.0,
+   "UACI_pass": 0.25,
+   "NPCR_min": 17.132568359375,
+   "UACI_min": 1.3210401348039216,
+   "UACI_max": 34.32517855775122
+  },
+  "S0: ACM + Chen XOR (Guan-style)": {
+   "trials": 800,
+   "NPCR": 0.00152587890625,
+   "NPCR_ci": 0.0,
+   "UACI": 2.4174708946078434e-05,
+   "UACI_ci": 4.736399147265612e-06,
+   "bits": 0.00038623809814453125,
+   "bits_ci": 1.7792073196986404e-05,
+   "NPCR_pass": 0.0,
+   "UACI_pass": 0.0,
+   "NPCR_min": 0.00152587890625,
+   "UACI_min": 5.983838848039216e-06,
+   "UACI_max": 0.000999301087622549
+  },
+  "AES-128-CBC (fixed IV)": {
+   "trials": 800,
+   "NPCR": 48.52167320251465,
+   "NPCR_ci": 2.0211768942138333,
+   "UACI": 16.306943676518458,
+   "UACI_ci": 0.6789544702328446,
+   "bits": 24.35597252845764,
+   "bits_ci": 1.014513487031258,
+   "NPCR_pass": 0.0,
+   "UACI_pass": 0.25,
+   "NPCR_min": 0.1953125,
+   "UACI_min": 0.06384756050857843,
+   "UACI_max": 33.41835171568628
+  },
+  "AES-128-GCM (fixed nonce)": {
+   "trials": 800,
+   "NPCR": 0.00152587890625,
+   "NPCR_ci": 0.0,
+   "UACI": 2.091351677389706e-05,
+   "UACI_ci": 4.2635909925462554e-06,
+   "bits": 0.00035762786865234375,
+   "bits_ci": 1.6959080824067543e-05,
+   "NPCR_pass": 0.0,
+   "UACI_pass": 0.0,
+   "NPCR_min": 0.00152587890625,
+   "UACI_min": 5.983838848039216e-06,
+   "UACI_max": 0.0010711071537990195
+  },
+  "HCC-2 (R=2, fixed nonce)": {
+   "trials": 800,
+   "NPCR": 99.60875701904297,
+   "NPCR_ci": 0.0017612570241378322,
+   "UACI": 33.45242557899624,
+   "UACI_ci": 0.006216209828088224,
+   "bits": 49.999263525009155,
+   "bits_ci": 0.004836913354261858,
+   "NPCR_pass": 94.25,
+   "UACI_pass": 94.875,
+   "NPCR_min": 99.51324462890625,
+   "UACI_min": 33.19511263978248,
+   "UACI_max": 33.74565573299632
+  },
+  "R=1": {
+   "trials": 800,
+   "NPCR": 99.61903762817383,
+   "NPCR_ci": 0.22623210189895734,
+   "UACI": 33.46555137634277,
+   "UACI_ci": 0.07635522396907087,
+   "bits": 50.00444030761719,
+   "bits_ci": 0.11351464075489863,
+   "NPCR_pass": 99.375,
+   "UACI_pass": 88.375,
+   "NPCR_min": 20.50628662109375,
+   "UACI_min": 6.85958563112745,
+   "UACI_max": 33.76646154067095
+  },
+  "R=3": {
+   "trials": 800,
+   "NPCR": 99.60923767089844,
+   "NPCR_ci": 0.0016484252582729128,
+   "UACI": 33.4464879802629,
+   "UACI_ci": 0.006243146917070744,
+   "bits": 50.0000274181366,
+   "bits_ci": 0.00455733602505758,
+   "NPCR_pass": 95.75,
+   "UACI_pass": 95.125,
+   "NPCR_min": 99.54376220703125,
+   "UACI_min": 33.14715815525429,
+   "UACI_max": 33.71746586818321
+  },
+  "add-XOR chain, no S-box (R=2)": {
+   "trials": 800,
+   "NPCR": 99.58168411254883,
+   "NPCR_ci": 0.005066504400466082,
+   "UACI": 33.47735876943551,
+   "UACI_ci": 0.006252209532750103,
+   "bits": 49.56483030319214,
+   "bits_ci": 0.07460952982170704,
+   "NPCR_pass": 60.75000000000001,
+   "UACI_pass": 95.625,
+   "NPCR_min": 99.3560791015625,
+   "UACI_min": 33.168987199371934,
+   "UACI_max": 33.755714566099876
+  },
+  "no diffusion (ACM+XOR, R=2)": {
+   "trials": 800,
+   "NPCR": 0.00152587890625,
+   "NPCR_ci": 0.0,
+   "UACI": 2.6418648514093135e-05,
+   "UACI_ci": 6.320415450424121e-06,
+   "bits": 0.0003790855407714844,
+   "bits_ci": 1.8530908331961236e-05,
+   "NPCR_pass": 0.0,
+   "UACI_pass": 0.0,
+   "NPCR_min": 0.00152587890625,
+   "UACI_min": 5.983838848039216e-06,
+   "UACI_max": 0.00152587890625
+  },
+  "forward-only diffusion (R=2)": {
+   "trials": 800,
+   "NPCR": 99.60057640075684,
+   "NPCR_ci": 0.006045946057849583,
+   "UACI": 33.473148024315925,
+   "UACI_ci": 0.008700686702988306,
+   "bits": 49.990787982940674,
+   "bits_ci": 0.009039934805783459,
+   "NPCR_pass": 79.125,
+   "UACI_pass": 85.75,
+   "NPCR_min": 98.291015625,
+   "UACI_min": 32.941750919117645,
+   "UACI_max": 33.94235648360907
+  },
+  "no ACM (diffusion only, R=2)": {
+   "trials": 800,
+   "NPCR": 99.60992240905762,
+   "NPCR_ci": 0.0018720275529671084,
+   "UACI": 33.45331285514084,
+   "UACI_ci": 0.006373646553155143,
+   "bits": 49.99931335449219,
+   "bits_ci": 0.0049042543935936276,
+   "NPCR_pass": 95.625,
+   "UACI_pass": 96.0,
+   "NPCR_min": 99.5391845703125,
+   "UACI_min": 33.10395483877144,
+   "UACI_max": 33.7541228649663
+  },
+  "Logistic keystream (R=2)": {
+   "trials": 800,
+   "NPCR": 99.6083755493164,
+   "NPCR_ci": 0.0016812665296317068,
+   "UACI": 33.46830028459137,
+   "UACI_ci": 0.006230205618874016,
+   "bits": 50.00330686569214,
+   "bits_ci": 0.00477047093658068,
+   "NPCR_pass": 93.875,
+   "UACI_pass": 95.25,
+   "NPCR_min": 99.52850341796875,
+   "UACI_min": 33.19983388863358,
+   "UACI_max": 33.75154383042279
+  },
+  "HCC-2 (fresh nonce each call)": {
+   "trials": 800,
+   "NPCR": 99.60869789123535,
+   "NPCR_ci": 0.0017279052958712059,
+   "UACI": 33.466892377068014,
+   "UACI_ci": 0.006350221855854146,
+   "bits": 49.999332427978516,
+   "bits_ci": 0.004804274891341636,
+   "NPCR_pass": 93.5,
+   "UACI_pass": 94.375,
+   "NPCR_min": 99.54376220703125,
+   "UACI_min": 33.14820532705269,
+   "UACI_max": 33.73775706571691
+  }
+ },
+ "worst_case": {
+  "R=1": {
+   "first pixel": {
+    "NPCR": 99.62196350097656,
+    "NPCR_min": 99.58648681640625,
+    "UACI": 33.46471075918161
+   },
+   "last pixel": {
+    "NPCR": 99.93419647216797,
+    "NPCR_min": 99.91607666015625,
+    "UACI": 33.57673869413488
+   },
+   "centre": {
+    "NPCR": 99.61185455322266,
+    "NPCR_min": 99.5635986328125,
+    "UACI": 33.4453665041456
+   }
+  },
+  "HCC-2 full (R=2)": {
+   "first pixel": {
+    "NPCR": 99.60441589355469,
+    "NPCR_min": 99.56207275390625,
+    "UACI": 33.47430060891544
+   },
+   "last pixel": {
+    "NPCR": 99.6164321899414,
+    "NPCR_min": 99.54986572265625,
+    "UACI": 33.43073975806142
+   },
+   "centre": {
+    "NPCR": 99.62825775146484,
+    "NPCR_min": 99.59564208984375,
+    "UACI": 33.46384684244792
+   }
+  },
+  "R=3": {
+   "first pixel": {
+    "NPCR": 99.59716796875,
+    "NPCR_min": 99.57427978515625,
+    "UACI": 33.4417043947706
+   },
+   "last pixel": {
+    "NPCR": 99.61280822753906,
+    "NPCR_min": 99.58343505859375,
+    "UACI": 33.450522329293044
+   },
+   "centre": {
+    "NPCR": 99.615478515625,
+    "NPCR_min": 99.57733154296875,
+    "UACI": 33.484945858226105
+   }
+  },
+  "add-XOR chain, no S-box (R=2)": {
+   "first pixel": {
+    "NPCR": 99.42188262939453,
+    "NPCR_min": 99.38507080078125,
+    "UACI": 33.45378950530407
+   },
+   "last pixel": {
+    "NPCR": 99.60784912109375,
+    "NPCR_min": 99.5819091796875,
+    "UACI": 33.49104488597196
+   },
+   "centre": {
+    "NPCR": 99.50447082519531,
+    "NPCR_min": 99.47967529296875,
+    "UACI": 33.508243934780936
+   }
+  }
+ },
+ "key": {
+  "HCC-2 master key, 1 flipped bit, encryption (200 flips)": {
+   "NPCR": 99.61248779296875,
+   "UACI": 33.46850047392004,
+   "NPCR_min": 99.542236328125
+  },
+  "HCC-2 wrong key (1 bit) decrypt: pixel mismatch % / PSNR dB": {
+   "mismatch": 99.61034393310547,
+   "PSNR": 7.809303551599187
+  },
+  "Soleymani x0 + eps: NPCR %": {
+   "1e-10": 99.5941162109375,
+   "1e-13": 99.56512451171875,
+   "1e-14": 99.5758056640625,
+   "1e-15": 99.61700439453125,
+   "1e-16": 0.0
+  },
+  "Parida x0 + eps: NPCR %": {
+   "1e-10": 45.0714111328125,
+   "1e-13": 44.52667236328125,
+   "1e-14": 44.1741943359375,
+   "1e-15": 44.293212890625,
+   "1e-16": 44.1162109375
+  },
+  "S0 Chen x0 + eps: NPCR %": {
+   "1e-10": 99.61395263671875,
+   "1e-13": 99.5941162109375,
+   "1e-14": 99.58953857421875,
+   "1e-15": 99.62158203125,
+   "1e-16": 0.0
+  }
+ },
+ "nonce": {
+  "pairs": 707,
+  "NPCR": 99.60811242693048,
+  "UACI": 33.46790327580019,
+  "NPCR_min": 99.54071044921875,
+  "identical_fixed_nonce_S0": true,
+  "identical_fixed_nonce_HCC2": true,
+  "identical_pairs_fresh": 0
+ },
+ "affinity_pct": {
+  "Parida 2025": 100.0,
+  "Soleymani 2014": 100.0,
+  "S0 (Guan-style)": 100.0,
+  "AES-128-CBC": 0.0,
+  "AES-128-GCM (fixed nonce)": 100.0,
+  "HCC-2 (fixed nonce)": 0.0
+ },
+ "cpa3": {
+  "S0 (Guan-style)": {
+   "pixels_recovered_pct": 100.0,
+   "PSNR": 99.0,
+   "queries": 3
+  },
+  "Parida 2025": {
+   "pixels_recovered_pct": 100.0,
+   "PSNR": 99.0,
+   "queries": 3
+  },
+  "HCC-2 fixed nonce (nonce reuse)": {
+   "pixels_recovered_pct": 4.18853759765625,
+   "PSNR": 6.738632657473891,
+   "queries": 3
+  },
+  "HCC-2 fresh nonce per query": {
+   "pixels_recovered_pct": 4.26025390625,
+   "PSNR": 6.754752003463551,
+   "queries": 3
+  }
+ },
+ "soleymani_full_break_N16": {
+  "queries": 2049,
+  "recovered_all": true,
+  "targets": 5
+ },
+ "integrity": {
+  "trials": 1000,
+  "rejected": 1000,
+  "by_region": {
+   "header": [
+    1,
+    1
+   ],
+   "ciphertext": [
+    999,
+    999
+   ],
+   "tag": [
+    0,
+    0
+   ]
+  },
+  "truncations_rejected": "4/4",
+  "wrong_key_rejected": "20/20",
+  "unauthenticated_schemes_accept_tampering": "Parida, Soleymani, S0, AES-CBC: 100% (no integrity check)"
+ },
+ "random_keystream": {
+  "monobit": {
+   "pass_pct": 100.0,
+   "mean_p": 0.4862169033925443
+  },
+  "runs": {
+   "pass_pct": 99.0,
+   "mean_p": 0.5343355008869909
+  },
+  "block-frequency": {
+   "pass_pct": 100.0,
+   "mean_p": 0.48440245175015817
+  },
+  "byte chi-square": {
+   "pass_pct": 100.0,
+   "mean_p": 0.4893285116560232
+  },
+  "lag-1 serial correlation": {
+   "pass_pct": 100.0,
+   "mean_p": 0.5109450766785963
+  }
+ },
+ "random_cipher_zero_image": {
+  "monobit": {
+   "pass_pct": 99.0,
+   "mean_p": 0.4885816507676159
+  },
+  "runs": {
+   "pass_pct": 100.0,
+   "mean_p": 0.5106564830799675
+  },
+  "block-frequency": {
+   "pass_pct": 96.0,
+   "mean_p": 0.5219315140429338
+  },
+  "byte chi-square": {
+   "pass_pct": 99.0,
+   "mean_p": 0.5408854468956278
+  },
+  "lag-1 serial correlation": {
+   "pass_pct": 98.0,
+   "mean_p": 0.5294880142613215
+  }
+ },
+ "random_cipher_cameraman": {
+  "monobit": {
+   "pass_pct": 99.0,
+   "mean_p": 0.5178318516166883
+  },
+  "runs": {
+   "pass_pct": 100.0,
+   "mean_p": 0.4916011148987579
+  },
+  "block-frequency": {
+   "pass_pct": 98.0,
+   "mean_p": 0.4906025673638865
+  },
+  "byte chi-square": {
+   "pass_pct": 97.0,
+   "mean_p": 0.4713962715335718
+  },
+  "lag-1 serial correlation": {
+   "pass_pct": 98.0,
+   "mean_p": 0.5105894677479811
+  }
+ },
+ "reproducibility": {
+  "O0": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1,
+    -1
+   ],
+   "identical": true
+  },
+  "O2 (reference)": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1,
+    -1
+   ],
+   "identical": true
+  },
+  "O3 native": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1,
+    -1
+   ],
+   "identical": true
+  },
+  "O2 native FMA contraction": {
+   "first_divergence_byte_per_seed": [
+    0,
+    0,
+    0
+   ],
+   "identical": false
+  },
+  "O3 fast-math": {
+   "first_divergence_byte_per_seed": [
+    0,
+    0,
+    0
+   ],
+   "identical": false
+  },
+  "pure-Python float reference (4000 bytes)": {
+   "first_divergence_byte_per_seed": [
+    -1,
+    -1
+   ],
+   "identical": true
+  }
+ },
+ "timing_ms": {
+  "256": {
+   "HCC-2 encrypt (fresh nonce, incl. key schedule)": [
+    43.304135166666434,
+    8.943910712409249
+   ],
+   "HCC-2 decrypt (core)": [
+    70.6307534666621,
+    11.255876581224864
+   ],
+   "HCC-2 seal (encrypt+MAC)": [
+    40.328960299988616,
+    10.904130535123677
+   ],
+   "HCC-2 open (verify+decrypt)": [
+    46.55161813334038,
+    3.460442172029377
+   ],
+   "S0 ACM+Chen XOR": [
+    5.922111433361958,
+    0.08740290939322111
+   ],
+   "Parida 2025": [
+    0.1664044000070438,
+    0.01476592039399207
+   ],
+   "Soleymani 2014 (p=3, key setup excluded)": [
+    3.980103066661892,
+    0.09153305553182128
+   ],
+   "AES-128-CBC": [
+    0.05773813334523462,
+    0.007450226831971439
+   ],
+   "AES-128-GCM": [
+    0.016330133337305597,
+    0.011788079071208409
+   ]
+  },
+  "512": {
+   "HCC-2 encrypt (fresh nonce, incl. key schedule)": [
+    128.8822727666608,
+    19.885227992306962
+   ],
+   "HCC-2 decrypt (core)": [
+    136.28799866667123,
+    9.073477350851798
+   ],
+   "HCC-2 seal (encrypt+MAC)": [
+    146.4830460000068,
+    29.44865512485799
+   ],
+   "HCC-2 open (verify+decrypt)": [
+    124.83966013334111,
+    7.378601962535955
+   ],
+   "S0 ACM+Chen XOR": [
+    22.833991766647916,
+    2.0160809888245
+   ],
+   "Parida 2025": [
+    0.7791066333387183,
+    0.03841644780485042
+   ],
+   "Soleymani 2014 (p=3, key setup excluded)": [
+    18.366270666660967,
+    1.4369885523933679
+   ],
+   "AES-128-CBC": [
+    0.1634978666667545,
+    0.02371760698862169
+   ],
+   "AES-128-GCM": [
+    0.044894433343264005,
+    0.010366679624961718
+   ]
+  }
+ },
+ "robustness": {
+  "S0": {
+   "salt_pepper_1pct_PSNR": 27.933018313855897,
+   "block_64x64_PSNR": 19.800940444939176
+  },
+  "Parida 2025": {
+   "salt_pepper_1pct_PSNR": 24.841531000902997,
+   "block_64x64_PSNR": 16.764510113849358
+  },
+  "Soleymani 2014": {
+   "salt_pepper_1pct_PSNR": 18.80298365489676,
+   "block_64x64_PSNR": 17.814725709967696
+  },
+  "HCC-2": {
+   "salt_pepper_1pct_PSNR": 18.4617963031339,
+   "block_64x64_PSNR": 14.96824509864058
+  }
+ },
+ "rgb": {
+  "lossless": true,
+  "entropy": [
+   7.997429378308873,
+   7.9972284386250365,
+   7.997480612317294
+  ],
+  "corr_H": [
+   -0.0032621319129146164,
+   0.007634896624640496,
+   0.014572740257159489
+  ],
+  "plain_entropy": [
+   7.34054977375863,
+   7.440170985922484,
+   7.416100284754984
+  ]
+ },
+ "seed_resolution_pct_bytes_changed(x0,y0,z0)": {
+  "1e-10": [
+   99.56512451171875,
+   99.6063232421875,
+   99.57733154296875
+  ],
+  "1e-12": [
+   99.59564208984375,
+   99.59259033203125,
+   99.6124267578125
+  ],
+  "1e-13": [
+   99.62921142578125,
+   99.57427978515625,
+   99.6063232421875
+  ],
+  "1e-14": [
+   99.59716796875,
+   99.60784912109375,
+   99.60784912109375
+  ],
+  "1e-15": [
+   0.0,
+   99.59564208984375,
+   0.0
+  ],
+  "1e-16": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "r3": {
+  "acm_audit_fixed_point_only": {
+   "N": 256,
+   "parameter_sets": 600,
+   "draws_per_accepted": 1.1416666666666666,
+   "fixed_point_share_max": 0.0078125,
+   "period_min": 3.0,
+   "period_p5": 12.0,
+   "period_median": 64.0,
+   "period_max": 256.0,
+   "share_period_below_pmin": 5.666666666666666,
+   "share_period_le_8": 4.333333333333334,
+   "pmin": 16
+  },
+  "acm_audit_final_criteria": {
+   "N": 256,
+   "parameter_sets": 600,
+   "draws_per_accepted": 3.7133333333333334,
+   "fixed_point_share_max": 0.0001220703125,
+   "period_min": 96.0,
+   "period_p5": 96.0,
+   "period_median": 128.0,
+   "period_max": 256.0,
+   "share_period_below_pmin": 0.0,
+   "share_period_le_8": 0.0,
+   "pmin": 16
+  },
+  "max_period_N256": 256,
+  "size_feasibility": {
+   "16": {
+    "success_of_100": 100,
+    "mean_attempts": 16.64
+   },
+   "24": {
+    "success_of_100": 97,
+    "mean_attempts": 44.96907216494845
+   },
+   "32": {
+    "success_of_100": 100,
+    "mean_attempts": 4.7
+   },
+   "48": {
+    "success_of_100": 100,
+    "mean_attempts": 6.54
+   },
+   "64": {
+    "success_of_100": 100,
+    "mean_attempts": 1.945
+   },
+   "128": {
+    "success_of_100": 100,
+    "mean_attempts": 2.76
+   },
+   "256": {
+    "success_of_100": 100,
+    "mean_attempts": 2.57
+   },
+   "512": {
+    "success_of_100": 100,
+    "mean_attempts": 1.0
+   }
+  },
+  "sbox_modulo_bias_32bit": {
+   "max_relative_deviation": 5.9138983488082886e-08,
+   "log2": -24.011315313227833
+  },
+  "sbox_modulo_bias_16bit_first_version": {
+   "max_relative_deviation": 0.003875732421875
+  },
+  "header_parsing": {
+   "first_version_pre_auth_ms": {
+    "R=2": 2.5443600000016886,
+    "R=50": 69.3747870000152,
+    "R=255": 345.09077900008833
+   },
+   "final_error_types": {
+    "ValueError": 1000
+   },
+   "final_ms_mean": 0.018609937000746868,
+   "final_ms_max": 0.15002400004959782,
+   "supported_N": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+   ],
+   "max_R": 4
+  },
+  "integrity_exhaustive": {
+   "by_region": {
+    "header (all 160 bits)": [
+     160,
+     160
+    ],
+    "tag (all 256 bits)": [
+     256,
+     256
+    ],
+    "ciphertext (1000 random bits)": [
+     1000,
+     1000
+    ]
+   },
+   "extension_rejected": 2,
+   "all_rejected": true
+  },
+  "cpa_baseline": {
+   "target_zero_pct": 10.504150390625,
+   "uniform_guess_pct": 0.390625,
+   "expected_no_information_pct": 4.111183068976318
+  }
+ },
+ "verify": {
+  "crosscheck": [
+   {
+    "N": 32,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 32,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 32,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 32,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 32,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 64,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 64,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 64,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 64,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 64,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 128,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 128,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 128,
+    "identical": true,
+    "roundtrip": true
+   },
+   {
+    "N": 256,
+    "identical": true,
+    "roundtrip": true
+   }
+  ],
+  "roundtrip": [
+   {
+    "N": 32,
+    "kind": "random",
+    "ok": true
+   },
+   {
+    "N": 32,
+    "kind": "zeros",
+    "ok": true
+   },
+   {
+    "N": 32,
+    "kind": "ones",
+    "ok": true
+   },
+   {
+    "N": 32,
+    "kind": "ramp",
+    "ok": true
+   },
+   {
+    "N": 64,
+    "kind": "random",
+    "ok": true
+   },
+   {
+    "N": 64,
+    "kind": "zeros",
+    "ok": true
+   },
+   {
+    "N": 64,
+    "kind": "ones",
+    "ok": true
+   },
+   {
+    "N": 64,
+    "kind": "ramp",
+    "ok": true
+   },
+   {
+    "N": 128,
+    "kind": "random",
+    "ok": true
+   },
+   {
+    "N": 128,
+    "kind": "zeros",
+    "ok": true
+   },
+   {
+    "N": 128,
+    "kind": "ones",
+    "ok": true
+   },
+   {
+    "N": 128,
+    "kind": "ramp",
+    "ok": true
+   },
+   {
+    "N": 256,
+    "kind": "random",
+    "ok": true
+   },
+   {
+    "N": 256,
+    "kind": "zeros",
+    "ok": true
+   },
+   {
+    "N": 256,
+    "kind": "ones",
+    "ok": true
+   },
+   {
+    "N": 256,
+    "kind": "ramp",
+    "ok": true
+   },
+   {
+    "N": 512,
+    "kind": "random",
+    "ok": true
+   },
+   {
+    "N": 512,
+    "kind": "zeros",
+    "ok": true
+   },
+   {
+    "N": 512,
+    "kind": "ones",
+    "ok": true
+   },
+   {
+    "N": 512,
+    "kind": "ramp",
+    "ok": true
+   }
+  ],
+  "sboxes_bijective": true,
+  "all_identical": true
+ },
+ "integrity_stratified": {
+  "header": [
+   300,
+   300
+  ],
+  "ciphertext": [
+   400,
+   400
+  ],
+  "tag": [
+   300,
+   300
+  ],
+  "unmodified_opens": true,
+  "header_len": 20
+ },
+ "sizes": {
+  "128": {
+   "trials": 80,
+   "NPCR": 99.62028503417969,
+   "UACI": 33.48362432741651,
+   "NPCR_pass": 97.5,
+   "UACI_pass": 96.25,
+   "NPCR_crit": 99.5292169004512,
+   "UACI_band": [
+    33.10121110520426,
+    33.82587222812908
+   ],
+   "NPCR_min": 99.52392578125
+  },
+  "512": {
+   "trials": 80,
+   "NPCR": 99.61097717285156,
+   "UACI": 33.46688483743107,
+   "NPCR_pass": 96.25,
+   "UACI_pass": 96.25,
+   "NPCR_crit": 99.58933547511279,
+   "UACI_band": [
+    33.37295902630106,
+    33.554124307032275
+   ],
+   "NPCR_min": 99.57618713378906
+  }
+ },
+ "header_validation": {
+  "N=65535 (unsupported size)": {
+   "result": "rejected: unsupported image size 65535 (supported: powers of two 32..4096)",
+   "ms": 0.029986999948050652
+  },
+  "R=255 rounds": {
+   "result": "rejected: unsupported round count 255",
+   "ms": 0.004709999984697788
+  },
+  "valid size, forged tag (N=4096)": {
+   "result": "rejected: authentication failed",
+   "ms": 32.584383999960664
+  },
+  "wrong length": {
+   "result": "rejected: length does not match header",
+   "ms": 0.014582999938284047
+  },
+  "empty": {
+   "result": "rejected: container too short",
+   "ms": 0.002223000024059729
+  }
+ },
+ "integrity_gcm_rejected": 1000,
+ "ideal": {
+  "entropy": 8.0,
+  "chi2_crit": 293.25,
+  "npcr_ideal": 99.609375,
+  "uaci_ideal": 33.46354166666667,
+  "npcr_crit": 99.5692959502256,
+  "uaci_lo": 33.282376385935464,
+  "uaci_hi": 33.64470694739787
+ },
+ "r1_npcr_dist": {
+  "median": 99.80010986328125,
+  "share_above_ideal": 96.625,
+  "n_below_99": 3,
+  "trials": 800
+ }
+}

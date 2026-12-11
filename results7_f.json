@@ -1,0 +1,40 @@
+{
+ "reproducibility_20_seeds": {
+  "O0": {
+   "seeds": 20,
+   "identical_seeds": 20,
+   "first_divergence": [
+    -1
+   ]
+  },
+  "O2 (reference)": {
+   "seeds": 20,
+   "identical_seeds": 20,
+   "first_divergence": [
+    -1
+   ]
+  },
+  "O3 native": {
+   "seeds": 20,
+   "identical_seeds": 20,
+   "first_divergence": [
+    -1
+   ]
+  },
+  "O2 native FMA contraction": {
+   "seeds": 20,
+   "identical_seeds": 0,
+   "first_divergence": [
+    0,
+    1
+   ]
+  },
+  "O3 fast-math": {
+   "seeds": 20,
+   "identical_seeds": 0,
+   "first_divergence": [
+    0
+   ]
+  }
+ }
+}

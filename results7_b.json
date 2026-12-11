@@ -1,0 +1,18 @@
+{
+ "nonce_reuse_difference_uniformity": {
+  "pairs": 36,
+  "positions_per_pair": 65536,
+  "chi2_add_diff_pooled": 248.13129340277777,
+  "p_add": 0.6092378802818802,
+  "chi2_xor_diff_pooled": 269.67816840277777,
+  "p_xor": 0.25229695044921285,
+  "share_pairs_p_below_0_01_add": 0.0,
+  "share_pairs_p_below_0_01_xor": 0.0
+ },
+ "related_nonce_1bit": {
+  "pairs": 100,
+  "NPCR": 99.60862731933594,
+  "UACI": 33.48624429141774,
+  "NPCR_min": 99.5452880859375
+ }
+}
