@@ -1,4 +1,4 @@
-scheme,image,NPCR,UACI,bits_changed_pct
+python3 -c "import common; print('Experiment output directory:', common.OUT)"scheme,image,NPCR,UACI,bits_changed_pct
 Parida 2025 (Tinkerbell LSB + ACM),Cameraman,0.00152587890625,5.983838848039216e-06,0.00019073486328125
 Parida 2025 (Tinkerbell LSB + ACM),Cameraman,0.00152587890625,5.983838848039216e-06,0.0003814697265625
 Parida 2025 (Tinkerbell LSB + ACM),Cameraman,0.00152587890625,5.983838848039216e-06,0.0003814697265625
